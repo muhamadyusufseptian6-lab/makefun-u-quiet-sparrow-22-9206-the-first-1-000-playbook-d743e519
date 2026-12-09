@@ -1,8 +1,8 @@
 # The First $1,000 Playbook
 
-[![make.fun](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519.svg)](https://make.fun/competitions/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
-[![Rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/muhamadyusufseptian6-lab/makefun-u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/rank.svg)](https://make.fun/competitions/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
-[![Reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/muhamadyusufseptian6-lab/makefun-u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/reward.svg)](https://make.fun/competitions/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![make.fun](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![Rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/muhamadyusufseptian6-lab/makefun-u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![Reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/muhamadyusufseptian6-lab/makefun-u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
 
 One short plan, 811 characters, for making $1,000 in the first week with an AI agent — written for someone starting with no audience and no capital.
 
